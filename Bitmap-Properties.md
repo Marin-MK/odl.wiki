@@ -6,9 +6,9 @@ Furthermore, Bitmap instances have the following public properties:
 * `Width`: The width of the bitmap.
 * `Height`: The height of the bitmap.
 * `Disposed`: Whether the bitmap is disposed.
-* `Font`: The font associated with the bitmap. More on this in Bitmap Manipulation and Fonts.
+* `Font`: The font associated with the bitmap. More on this in [Bitmap Manipulation](../wiki/Bitmap-Manipulation) and [Fonts](../wiki/Fonts).
 * `PixelPointer`: The pointer to the pixel array representing the bitmap. This is allocated and freed by SDL!
-* `Locked`: Whether the bitmap is currently locked for manipulation. More on this in Bitmap Manipulation.
+* `Locked`: Whether the bitmap is currently locked for manipulation. More on this in [Bitmap Manipulation](../wiki/Bitmap-Manipulation).
 * `InternalBitmaps`: For chunky bitmaps, this is a list of bitmaps that make up the actual image.
 * `IsChunky`: Whether the bitmap is chunky.
 * `ChunkSize`: The maximum size of each chunk, if this bitmap is chunky.
