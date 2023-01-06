@@ -3,4 +3,4 @@ An odl Bitmap is a wrapper around an SDL2 Surface. A bitmap stores all the relev
 ### Index
 * [Structure](../wiki/Bitmap-Structure)
 * [Properties](../wiki/Bitmap-Properties)
-* Manipulation
+* [Manipulation](../wiki/Bitmap-Manipulation)
