@@ -5,7 +5,7 @@ For more information on each topic, visit one of the pages below:
 ## Index
 * Viewport
 * Sprite
-* Bitmap
+* [Bitmap](../wiki/Bitmap)
 * Font
 * Audio
 * Input
